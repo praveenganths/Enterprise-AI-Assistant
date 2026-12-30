@@ -1,0 +1,93 @@
+.app-shell {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background:
+    radial-gradient(circle at top left, rgb(37 99 235 / 12%), transparent 35%),
+    #f8fafc;
+}
+
+.foundation-card {
+  width: min(620px, 100%);
+  padding: 48px;
+  border: 1px solid #e2e8f0;
+  border-radius: 20px;
+  background: white;
+  box-shadow: 0 20px 50px rgb(15 23 42 / 10%);
+  text-align: center;
+}
+
+.icon-badge {
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 20px;
+  display: grid;
+  place-items: center;
+  border-radius: 16px;
+  color: #1d4ed8;
+  background: #eff6ff;
+}
+
+.icon-badge svg {
+  width: 28px;
+  height: 28px;
+}
+
+.eyebrow {
+  color: #2563eb;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.foundation-card h1 {
+  margin: 8px 0 12px;
+  color: #0f172a;
+  font-size: clamp(32px, 6vw, 52px);
+  line-height: 1.05;
+}
+
+.subtitle {
+  color: #64748b;
+}
+
+.status-line {
+  min-height: 24px;
+  margin-top: 28px;
+  color: #475569;
+}
+
+.status-error {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #b91c1c;
+}
+
+.status-error svg,
+.status-grid svg {
+  width: 18px;
+  height: 18px;
+}
+
+.status-grid {
+  margin-top: 28px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.status-grid span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 12px;
+  border: 1px solid #dbeafe;
+  border-radius: 999px;
+  color: #1e40af;
+  background: #eff6ff;
+  font-size: 14px;
+}

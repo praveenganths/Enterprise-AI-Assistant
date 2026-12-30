@@ -1,0 +1,19 @@
+{
+  "name": "Enterprise AI Assistant",
+  "image": "mcr.microsoft.com/devcontainers/python:1-3.12-bookworm",
+  "features": {
+    "ghcr.io/devcontainers/features/node:1": {
+      "version": "24"
+    },
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {}
+  },
+  "forwardPorts": [5173, 8000, 5432, 6333, 6379, 9000, 9001],
+  "portsAttributes": {
+    "5173": { "label": "Frontend", "onAutoForward": "openPreview" },
+    "8000": { "label": "FastAPI" },
+    "9001": { "label": "MinIO Console" }
+  },
+  "postCreateCommand": "python -m pip install --upgrade pip uv && cd frontend && npm install",
+  "remoteUser": "vscode"
+}
+
